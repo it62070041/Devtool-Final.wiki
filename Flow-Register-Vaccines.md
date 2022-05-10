@@ -17,7 +17,8 @@
 
 ## แผนการพัฒนา
 ![task](https://user-images.githubusercontent.com/56312673/167593151-bb03a5a7-b10a-474c-ab0d-808d64ddcda1.PNG)
->>ทำงานโดยจะมีการนำ Project management tools เข้ามาใช้งานคือ Jira เพื่อช่วยในการจัดการงานและตรวจสอบ Task การทำงาน
+>ทำงานโดยจะมีการนำ Project management tools เข้ามาใช้งานคือ Jira เพื่อช่วยในการจัดการงานและตรวจสอบ Task การทำงาน
+
 [[View List of Task|https://workwithus.atlassian.net/jira/software/projects/DEV/boards/2]]
 
 ## UI Flow
