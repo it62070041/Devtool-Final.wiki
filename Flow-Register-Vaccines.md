@@ -8,6 +8,18 @@
 4. Click ปุ่มทำรายการ เพื่อลงทะเบียนรับวัคซีน covid-19 จากนั้นจะเข้าสู่หน้าตรวจสอบความถูกต้องของข้อมูล
 5. Click ยอมรับเงื่อนไข และกดปุ่มยืนยัน จากนั้นจะทำการบันทึกข้อมูลที่ทำการลงทะเบียน และแสดงหน้าทำรายการสำเร็จ
 
+## การออกแบบการพัฒนา
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38"  src="https://user-images.githubusercontent.com/56312673/167594272-f2cde9cd-f92e-4e31-8dd8-649b1fc693f6.PNG" >
+
+1. Frontend ใช้ Next.js ในการพัฒนาโดยมีการรับส่งข้อมูลกับ Backend
+2. Backend ใช้ Node.js และ Express ในการสร้าง RESTApi และใช้ Mongoose จัดการ Database
+3. Database ใช้ MongoDB เป็นฐานข้อมูล
+
+## แผนการพัฒนา
+![task](https://user-images.githubusercontent.com/56312673/167593151-bb03a5a7-b10a-474c-ab0d-808d64ddcda1.PNG)
+>>ทำงานโดยจะมีการนำ Project management tools เข้ามาใช้งานคือ Jira เพื่อช่วยในการจัดการงานและตรวจสอบ Task การทำงาน
+[[View List of Task|https://workwithus.atlassian.net/jira/software/projects/DEV/boards/2]]
+
 ## UI Flow
 ### หน้า Main
 ![home](https://user-images.githubusercontent.com/56312673/167573210-b538353f-fdbf-4a8e-b753-5c792b01b782.PNG)
