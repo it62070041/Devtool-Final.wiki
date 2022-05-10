@@ -49,13 +49,13 @@
 
 ### Backend
 <p align="center">
-<img width="600" src="https://user-images.githubusercontent.com/56312673/167589692-9cbd43d2-ffe4-44c7-8e5d-f3ac2118aef8.PNG">
+<img width="600" src="https://user-images.githubusercontent.com/56312673/167609610-160a4ddf-5e44-466d-b719-dd2d48241333.PNG">
 </p>
 
 1. Design API ออกแบบ API ในการจัดการข้อมูลของ รายรับ-รายจ่าย ตามหลัก CRUD คือ Create, Read, Update, Delete และ มีการกำหนด Endpoint, รูปแบบการ Request โดยกำหนด API Method GET, POST, PUT, DELETE และรูปแบบการ Response ในรูปแบบของ JSON ของ API ในการทำ Request
 2. Develop จะใช้ NodeJS ในการสร้างและการทำงานของ API
 3. Test API ด้วย Postman
-4. Deploy โดยใช้ Docker จะใช้ Heroku
+4. Deploy โดยใช้ Docker จะใช้ Docker
 
 ### Database
 
